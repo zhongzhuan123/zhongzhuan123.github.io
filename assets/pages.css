@@ -1,0 +1,279 @@
+.sub .bar > .solid {
+  margin-left: auto;
+}
+.sub .sky {
+  background: #f3f4ff url(brand/sky.webp) center/100% 100% no-repeat;
+  text-align: center;
+  padding: 28px 0 44px;
+}
+.crumbs {
+  font-size: 14px;
+  color: #454558;
+  margin-bottom: 24px;
+  word-spacing: 4px;
+}
+.crumbs a:hover,
+.jump a:not(.solid):hover,
+.profile:hover,
+.sub footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.sub h1 {
+  font-size: clamp(38px, 4.2vw, 58px);
+  letter-spacing: -0.04em;
+}
+.sub h1 small {
+  display: inline-block;
+  font: 400 0.4em var(--mono);
+  letter-spacing: -0.04em;
+  vertical-align: middle;
+}
+.sky p {
+  max-width: 660px;
+  margin: 18px auto 0;
+  line-height: 1.75;
+  color: #39394e;
+  text-wrap: pretty;
+}
+.sky .coverage {
+  margin-top: 10px;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.jump,
+.pager,
+.identity,
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.jump,
+.pager {
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: 15px;
+}
+.jump {
+  gap: 28px;
+  margin-top: 22px;
+}
+.jump a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.sub h2 {
+  font-size: clamp(26px, 2.2vw, 34px);
+  line-height: 1.35;
+}
+.block,
+.also {
+  padding-block: 48px 56px;
+}
+.block + .block,
+.block + .also {
+  border-top: 1px solid var(--line);
+}
+.block p {
+  max-width: 920px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--sub);
+  margin: 12px 0 24px;
+}
+.sub .table-box {
+  max-height: min(70vh, 820px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  scrollbar-color: #bdbbff var(--mist);
+}
+.sub table {
+  border-spacing: 0;
+  border-collapse: separate;
+  white-space: normal;
+  font-size: 14px;
+}
+.sub caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.sub th,
+.sub td {
+  padding: 16px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  min-width: 100px;
+  max-width: 320px;
+}
+.sub th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  white-space: nowrap;
+  font-weight: 500;
+}
+.sub td:first-child {
+  min-width: 168px;
+}
+.sub td:nth-child(2) {
+  min-width: 144px;
+}
+.sub tr:last-child td {
+  border: 0;
+}
+.sub tr:hover td {
+  background: #f8f8ff;
+}
+.sub td a {
+  font-size: 15px;
+}
+.identity img {
+  border-radius: 4px;
+  object-fit: contain;
+}
+.profile {
+  display: inline-flex;
+  gap: 5px;
+  max-width: 100%;
+}
+.sub #prices td:nth-child(3),
+.sub #prices td:nth-child(4) {
+  min-width: 190px;
+}
+.sub .guide p {
+  line-height: 1.85;
+  color: #ebebff;
+}
+.sub .guide .wrap {
+  padding-block: 56px;
+}
+.pager {
+  margin: 24px 0;
+  gap: 6px;
+}
+.pager:last-child {
+  margin-bottom: 0;
+}
+.pager a,
+.pager span {
+  display: grid;
+  place-items: center;
+  min-width: 42px;
+  min-height: 44px;
+  padding: 0 10px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.pager a {
+  border: 1px solid var(--line);
+}
+.pager a:hover {
+  background: var(--mist);
+}
+.pager span[aria-current] {
+  color: white;
+  background: var(--ink);
+}
+@media (max-width: 991px) {
+  .sub .bar {
+    height: auto;
+    padding-block: 12px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .sub .bar nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    display: flex !important;
+    gap: 4px;
+    font-size: 14px;
+  }
+  .sub .sky {
+    padding: 24px 0 30px;
+    background-size: 155% 100%;
+  }
+  .sub .crumbs {
+    margin-bottom: 18px;
+  }
+  .sub .table-box {
+    background: var(--mist);
+  }
+  .sub td {
+    background: white;
+  }
+  .sub td:first-child,
+  .sub th:first-child {
+    position: sticky;
+    left: 0;
+    min-width: 128px;
+    max-width: 144px;
+    box-shadow: 1px 0 var(--line);
+  }
+  .sub th:first-child {
+    z-index: 2;
+  }
+  .sub th,
+  .sub td {
+    padding: 14px 12px;
+  }
+  .identity img {
+    display: none;
+  }
+  .sub .jump {
+    gap: 8px 14px;
+    font-size: 14px;
+  }
+  .sub .jump .solid {
+    padding-inline: 12px;
+    font-size: 14px;
+  }
+  .sub #matches td:nth-child(2) {
+    min-width: 200px;
+  }
+  .sub .jump:has(a:nth-child(4)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 360px;
+    margin-inline: auto;
+  }
+  .sub .jump a {
+    justify-content: center;
+  }
+  .sub .block p::after {
+    content: ' 表格可左右滑动。';
+    color: var(--sub);
+  }
+  .sub .block {
+    padding-block: 36px;
+  }
+  .sub h1 {
+    font-size: clamp(26px, 8vw, 34px);
+    text-wrap: balance;
+  }
+  .sub h1 small {
+    display: block;
+    margin-top: 12px;
+  }
+  .sub .sky p {
+    font-size: 15px;
+  }
+  .pager span,
+  .pager a {
+    min-width: 34px;
+    padding: 0 7px;
+  }
+  .pager span:not([aria-current]) {
+    min-width: 12px;
+    padding: 0;
+  }
+  .sub footer .brand + span {
+    line-height: 1.8;
+  }
+}

@@ -1,0 +1,12 @@
+dist/
+directory.json.tmp
+__pycache__/
+.DS_Store
+
+# Private build inputs; publish only the checked Pages directory.
+/directory.json
+*.json.tmp
+*.json.*.tmp
+.env
+.env.*
+/directory.json.baseline

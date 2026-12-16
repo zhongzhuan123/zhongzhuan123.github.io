@@ -1,0 +1,14 @@
+<svg viewBox="0 0 1440 360" xmlns="http://www.w3.org/2000/svg" fill="none">
+ <defs>
+  <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white"/><stop offset=".46" stop-color="#fff8fc"/><stop offset="1" stop-color="#aaa9fc"/></linearGradient>
+  <linearGradient id="back" x1="1" y1="0" x2=".35" y2="1"><stop stop-color="#9692ff"/><stop offset="1" stop-color="#5958b8"/></linearGradient>
+  <linearGradient id="fold" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#ffc5cf"/><stop offset="1" stop-color="#fbebff"/></linearGradient>
+  <g id="wing"><path d="M0 28 138 0 45 45Z" fill="url(#top)"/><path d="M45 45 138 0 57 77Z" fill="url(#back)"/><path d="m57 77 6-26L138 0Z" fill="#817be2"/><path d="M63 51 138 0 99 84Z" fill="url(#fold)"/><path d="M0 28 138 0 63 51" stroke="white" stroke-width="1.25"/></g>
+  <path id="spark" d="M0-13Q1 0 10 0 1 0 0 13-1 0-10 0-1 0 0-13" fill="white"/>
+ </defs>
+ <g stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-dasharray="5 8"><path d="M-38 272C135 336 233 200 163 182S111 292 274 166"/><path d="M1480 230c-83-20-138-22-184 6-72 45-143-3-125-40 17-34 73-8 41 22-41 38-80 7-124-14"/></g>
+ <use href="#wing" transform="translate(187 133) rotate(-12) scale(.97)"/>
+ <use href="#wing" transform="translate(1177 167) rotate(6) scale(-.87 .87)"/>
+ <use href="#wing" transform="translate(1272 73) rotate(-18) scale(-.36 .36)"/>
+ <use href="#spark" x="146" y="91"/><use href="#spark" x="337" y="222"/><use href="#spark" x="1232" y="149"/><use href="#spark" x="1091" y="73"/>
+</svg>
